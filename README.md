@@ -16,7 +16,7 @@ There is no account, and speed test results stay on your computer. Chats are sav
 The app goes online to load model lists and scores from Hugging Face and Epoch AI, to download models you pick, and to check this page for updates.
 
 ## Agent tools
-Agent tools are off until you turn them on. They can run commands and change files on your PC. Keep them on "ask" so you approve each action first.
+Agent tools are off until you turn them on. They can run commands and change files on your PC. Keep them on "ask" to approve each action first. "Auto" will exacute without human input.
 
 ## Updates
 TokenDeck checks for a new version when it opens and asks before installing it.
