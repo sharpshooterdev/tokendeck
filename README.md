@@ -8,7 +8,7 @@ Get the Windows installer from the [latest release](https://github.com/arisweetc
 Windows may say the publisher is unknown, because the app is not code-signed.
 
 ## What you need
-- Windows on a 64-bit PC
+- Windows on a 64-bit PC... macOS and Linux support coming soon.
 - [Ollama](https://ollama.com), [LM Studio](https://lmstudio.ai) or [llama.cpp](https://github.com/ggml-org/llama.cpp) to run the models
 
 ## Privacy
