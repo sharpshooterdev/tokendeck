@@ -19,4 +19,4 @@ The app goes online to load model lists and scores from Hugging Face and Epoch A
 Agent tools are off until you turn them on. They can run commands and change files on your PC. Keep them on "ask" so you approve each action first.
 
 ## Updates
-TokenDeck checks for a new version when it opens and asks before installing it. Each update must carry the maker's signature.
+TokenDeck checks for a new version when it opens and asks before installing it.
