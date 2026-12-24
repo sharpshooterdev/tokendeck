@@ -18,13 +18,13 @@ TokenDeck isn't code-signed yet, so Windows doesn't recognize who made it and ma
 To check that you have the real file, open PowerShell in your download folder and run:
 
 ```powershell
-Get-FileHash .\tokendeck-0.4.1-windows-x86_64-setup.exe
+Get-FileHash .\tokendeck-0.4.2-windows-x86_64-setup.exe
 ```
 
-For version 0.4.1 the result should be:
+For version 0.4.2 the result should be:
 
 ```
-F341D2C442014E5BFF1ECBE7E790E2D3927C8A629323A5C8692F66EEAF28C6D7
+4F1D77476884E7D4FCE73219BBCFE97C7575226BD13587B194F6BE8DFD3DCD94
 ```
 
 If it's different, don't run the file. 
