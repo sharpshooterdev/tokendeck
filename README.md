@@ -1,7 +1,8 @@
 # TokenDeck
 
 See which AI models fit your computer; chat with them; run teams of agents or simply experiment.
-
+Download models directly and chat.
+(Image models supported)
 
 Everything runs on your own PC.
 
