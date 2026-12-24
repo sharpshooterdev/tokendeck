@@ -5,7 +5,7 @@ See which AI models fit your computer and chat with them. Everything runs on you
 ## Download
 Get the Windows installer from the [latest release](https://github.com/arisweetcontact-del/tokendeck/releases/latest). It is the file ending in `-setup.exe`.
 
-Windows may say the publisher is unknown, because the app is not code-signed.
+Windows may say the publisher is unknown because the app is not code-signed.
 
 ## What you need
 - Windows on a 64-bit PC... macOS and Linux support coming soon.
@@ -27,4 +27,5 @@ TokenDeck checks for a new version when it opens and asks before installing it.
 
 ##
 <img width="1436" height="900" alt="image" src="https://github.com/user-attachments/assets/2657e157-901d-4c65-a3a3-4b409c73a783" />
-##
+## Agent Teams
+<img width="1444" height="896" alt="image" src="https://github.com/user-attachments/assets/bcabf7cb-c357-44c5-9c78-913d9b078b49" />
