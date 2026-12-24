@@ -6,7 +6,6 @@ Download models directly and chat.
 
 Everything runs on your own PC.
 
-I hand-coded roughly 65%; AI aided the rest 
 
 
 
