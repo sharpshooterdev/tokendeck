@@ -34,4 +34,6 @@ TokenDeck checks for a new version when it opens and asks before installing it.
 ##
 <img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/68024187-d73d-4424-89a5-c3d921e82d74" />
 
+##
+<img width="1440" height="900" alt="image" src="https://github.com/user-attachments/assets/e36e5e7f-1ab4-4824-9f1d-d7e9eaadd589" />
 
