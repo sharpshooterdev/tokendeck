@@ -1,6 +1,9 @@
 # TokenDeck
 
-See which AI models fit your computer and chat with them. Everything runs on your own PC.
+See which AI models fit your computer; chat with them; run teams of agents or simply experiment.
+
+
+Everything runs on your own PC.
 
 ## Download
 Get the Windows installer from the [latest release](https://github.com/arisweetcontact-del/tokendeck/releases/latest). It is the file ending in `-setup.exe`.
