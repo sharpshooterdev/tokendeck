@@ -32,6 +32,4 @@ TokenDeck checks for a new version when it opens and asks before installing it.
 ##
 <img width="1436" height="900" alt="image" src="https://github.com/user-attachments/assets/2657e157-901d-4c65-a3a3-4b409c73a783" />
 
-## Agent Teams
 
-<img width="1444" height="896" alt="image" src="https://github.com/user-attachments/assets/bcabf7cb-c357-44c5-9c78-913d9b078b49" />
