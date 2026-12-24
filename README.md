@@ -20,3 +20,4 @@ Agent tools are off until you turn them on. They can run commands and change fil
 
 ## Updates
 TokenDeck checks for a new version when it opens and asks before installing it.
+<img width="1436" height="900" alt="image" src="https://github.com/user-attachments/assets/2657e157-901d-4c65-a3a3-4b409c73a783" />
