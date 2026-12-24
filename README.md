@@ -10,9 +10,24 @@ Everything runs on your own PC.
 
 
 ## Download
-Get the Windows installer from the [latest release](https://github.com/arisweetcontact-del/tokendeck/releases/latest). It is the file ending in `-setup.exe`.
+Get the Windows installer from the [latest release](https://github.com/sharpshooterdev/tokendeck/releases/latest). It is the file ending in `-setup.exe`.
 
-Windows may say the publisher is unknown because the app is not code-signed.
+### Why does Windows show a blue warning?
+TokenDeck isn't code-signed yet, so Windows doesn't recognize who made it and may show "Windows protected your PC". Only download TokenDeck from this page.
+
+To check that you have the real file, open PowerShell in your download folder and run:
+
+```powershell
+Get-FileHash .\tokendeck-0.4.1-windows-x86_64-setup.exe
+```
+
+For version 0.4.1 the result should be:
+
+```
+F341D2C442014E5BFF1ECBE7E790E2D3927C8A629323A5C8692F66EEAF28C6D7
+```
+
+If it's different, don't run the file. If you'd rather not install an unsigned app, that's fine too.
 
 ## What you need
 - Windows on a 64-bit PC... macOS and Linux support coming soon.
