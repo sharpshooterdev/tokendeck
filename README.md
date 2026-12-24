@@ -27,7 +27,7 @@ For version 0.4.1 the result should be:
 F341D2C442014E5BFF1ECBE7E790E2D3927C8A629323A5C8692F66EEAF28C6D7
 ```
 
-If it's different, don't run the file. If you'd rather not install an unsigned app, that's fine too.
+If it's different, don't run the file. 
 
 ## What you need
 - Windows on a 64-bit PC... macOS and Linux support coming soon.
