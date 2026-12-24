@@ -6,6 +6,10 @@ Download models directly and chat.
 
 Everything runs on your own PC.
 
+I hand-coded roughly 65%; AI aided the rest 
+
+
+
 ## Download
 Get the Windows installer from the [latest release](https://github.com/arisweetcontact-del/tokendeck/releases/latest). It is the file ending in `-setup.exe`.
 
